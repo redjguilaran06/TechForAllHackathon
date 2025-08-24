@@ -1,3 +1,28 @@
-# Godot 4+ specific ignores
+# Godot-specific ignores
+.import/
+.export/
+mono_crash.*
+
+# Godot 4 cache
 .godot/
-/android/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Editor backups
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Compiled files
+*.pyc
+*.o
+*.so
+*.dll
+*.exe
+*.class
+
+# Logs
+*.log
